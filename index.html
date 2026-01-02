@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lan="es">
+    <head>
+        <link rel="stylesheet" href="styles.css">
+        <meta charset="utf-8">
+        <title>
+            Mi pimer página web
+        </title>
+    </head>    
+    <body>
+        <header>
+            <h1>Servicio técnico de pc´s</h1>
+            <img src="Logo.jpg">
+            <p>Reparación y mantenimiento</p>
+        </header>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Servicios</a>
+            <a href="https://wa.me/4492984274">Contacto</a>
+        </nav>
+        <main>
+            <section>
+                <h2>Sobre mí</h2> <p id="Sergio"></p>
+                <p>Soy ingeniero en tecnologías computacionales egresado en el año del 2024 de la universidad virtual CNCI</p>
+                <p>Soy técnico en reparación y mentenimiento de computadoras.</p>                
+            </section>
+            <section>
+                <ul>
+                    <li>Mantenimiento preventivo</li>
+                    <li>Actualización de hardware</li>
+                    <li>Instalación de software</li>
+                </ul>
+            </section>
+            <section>
+                <h2>Contacto</h2>
+                <form id="formulario">
+                    <label>Nombre:</label><br>
+                    <input type="text" id="nombre"><br><br>
+                    <label>Email:</label><br>
+                    <input type="email" id="email"><br><br>
+                    <label>Mensaje:</label><br>
+                    <textarea id="mensaje"></textarea><br><br>
+                    <button type="submit">Enviar</button>
+                </form>
+                <p id="resultado"></p>
+            </section>
+        </main>
+        <footer>
+            <button onclick="mostrarmensaje()">Gracias</button>
+            <p>2025-Mi sitio web</p><p id="mensaje"></p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
